@@ -1,0 +1,34 @@
+website Flipkart
+login bar with entire login tab and login image
+with class selector
+[class="K05FV0"] [class="QD1LBt"]
+
+with Css selector
+login bar with entire tab and login title
+[class="QD1LBt"] [class="v1zwn27"]
+
+
+Website Flipkart 
+request opt with class selector
+[class="dSM5Ub Kv3ekh KcXDCU"]
+
+
+Website Flipkart
+Product page Moto edge 60 Pro,
+Buy option, Emi option,
+Click here for flipkart Emi, With CSS selector
+[class="v1zwn21a v1zwn29 _1psv1zeb9 _1psv1ze0 _1psv1zefr"]
+
+Website Amazon 
+Amazon Brand - Vedaka Unpolished Chitra Rajma | 500 G | Premium Chitra Rajma
+Product label veg 
+by ID selector
+[id="inner-container-veg"]
+
+Website Amazon
+Amazon Brand - Vedaka Unpolished Chitra Rajma | 500 G | Premium Chitra Rajma
+Savings indicator icon
+by label
+[aria-label="Savings indicator icon"]
+
+

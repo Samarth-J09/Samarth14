@@ -1,0 +1,15 @@
+Thank you for giving me this opportunity.
+
+My name is Samarth Jadhav, and I am a Quality Engineer with experience in both manual and automation testing. 
+I have been working on web application testing, where my responsibilities include understanding requirements, creating test scenarios, executing test cases, reporting defects, and ensuring the overall quality of the application.
+
+Over time, I have developed a strong interest in automation testing and have been working with Playwright and JavaScript to automate test scenarios and improve testing efficiency.
+I also have experience with API testing using Postman, defect tracking through Jira, and version control using Git and GitHub.
+
+I enjoy working in Agile environments and collaborating with developers, business analysts, and other stakeholders to deliver high-quality software. 
+What I like most about QA is finding issues before they reach customers and building automation solutions that save time and improve reliability.
+
+Currently, I am focused on strengthening my automation skills and expanding my expertise in Playwright and JavaScript. 
+I am looking for an opportunity where I can contribute my testing experience, take on new challenges, and continue growing as a Quality Engineer.
+
+That's a brief introduction about me, Thank you.
